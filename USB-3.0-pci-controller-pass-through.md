@@ -9,7 +9,7 @@ My device is:
 
 2 Disable the xhci driver in the FreeBSD kernel.
 
-Now we must compile a custom kernel without xhci driver
+Compile a custom kernel without xhci driver
 
     # cd /usr/src/sys/amd64/conf
     # cp GENERIC MYKERNEL
@@ -58,7 +58,7 @@ Now if the output is like:
         class      = serial bus
         subclass   = USB
 
-4 We can pass the device with iohyve:
+4 Pass the device with iohyve:
 
     # iohyve set bsd(linux)guest pcidev:1=passthru,8/0/0
 
