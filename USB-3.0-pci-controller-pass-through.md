@@ -1,4 +1,4 @@
-1 Determine the bus/slot/function of the device that you want to pass through with 'pciconf -vl'
+1 Determine the bus/slot/function of the device that you want to pass through with 'pciconf -vl'.
 My device was:
 
     xhci1@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
