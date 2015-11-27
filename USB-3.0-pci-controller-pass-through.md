@@ -9,9 +9,9 @@ xhci1@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x
 2 Disable the xhci driver in the FreeBSD kernel
 Now we must compile a custom kernel without xhci driver
 
-# cd /usr/src/sys/amd64/conf
-# cp GENERIC MYKERNEL
-# ee MYKERNEL
+## # # cd /usr/src/sys/amd64/conf
+## # # cp GENERIC MYKERNEL
+## # # ee MYKERNEL
 
 Find and change lines as below
 
