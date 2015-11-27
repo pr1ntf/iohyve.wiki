@@ -53,7 +53,7 @@ and again:
 
 Now if the output is like:
 
-    ppt1@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
+    ppt0@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
         vendor     = 'VIA Technologies, Inc.'
         class      = serial bus
         subclass   = USB
