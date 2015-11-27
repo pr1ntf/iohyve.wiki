@@ -8,13 +8,14 @@ My device is:
         subclass   = USB
 
 2 Disable the xhci driver in the FreeBSD kernel.
+
 Now we must compile a custom kernel without xhci driver
 
     # cd /usr/src/sys/amd64/conf
     # cp GENERIC MYKERNEL
     # ee MYKERNEL
 
-Find and change lines as below
+Find and change lines as below:
 
     include GENERIC
     ident MYKERNEL
