@@ -30,7 +30,7 @@ Save and exit
 
 After reboot 'pciconf -vl' must return:
 
-    none@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
+    none0@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
         vendor     = 'VIA Technologies, Inc.'
         class      = serial bus
         subclass   = USB
