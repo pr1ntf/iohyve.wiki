@@ -37,7 +37,7 @@ After reboot 'pciconf -vl' must return:
 
 
  
-So the device is ready for the pass through 
+3 The device is ready for the pass through 
 
 
     # ee /boot/loader.conf
@@ -58,7 +58,7 @@ Now if the output is like:
         class      = serial bus
         subclass   = USB
 
-3 We can pass the device with iohyve:
+4 We can pass the device with iohyve:
 
     # iohyve set bsd(linux)guest pcidev:1=passthru,8/0/0
 
