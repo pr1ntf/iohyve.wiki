@@ -1,12 +1,12 @@
 1 Determine the bus/slot/function of the device that you want to pass through with 'pciconf -vl'
-My device was
+My device was:
 
     xhci1@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
         vendor     = 'VIA Technologies, Inc.'
         class      = serial bus
         subclass   = USB
 
-2 Disable the xhci driver in the FreeBSD kernel
+2 Disable the xhci driver in the FreeBSD kernel.
 Now we must compile a custom kernel without xhci driver
 
     # cd /usr/src/sys/amd64/conf
@@ -26,7 +26,7 @@ Save and exit
     # make installkernel KERNCONF=MYKERNEL
     # reboot
 
-Now after the reboot'pciconf -vl' must return
+After reboot 'pciconf -vl' must return
 
     none@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
         vendor     = 'VIA Technologies, Inc.'
@@ -35,28 +35,28 @@ Now after the reboot'pciconf -vl' must return
 
 
  
-So now the device is ready for the pass through 
+So the device is ready for the pass through 
 
 
     # ee /boot/loader.conf
 
-add this line
+add this line:
 
     pptdevs="8/0/0"
 
 save, exit, reboot 
-and again 
+and again:
 
     # pciconf -vl
 
-Now the output should be :
+Now the output should be:
 
     ppt1@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
         vendor     = 'VIA Technologies, Inc.'
         class      = serial bus
         subclass   = USB
 
-3 Now you can pass the device as a normal iohyve pci pass through
+3 Now you can pass the device as a normal iohyve pci pass through:
 
     # iohyve set bsd(linux)guest pcidev:1=passthru,8/0/0
 
