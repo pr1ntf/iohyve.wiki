@@ -17,7 +17,6 @@ Compile a custom kernel without xhci driver
 
 Find and change lines as below:
 
-    include GENERIC
     ident MYKERNEL
     #device		xhci			# XHCI PCI->USB interface (USB 3.0)
 
