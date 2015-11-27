@@ -51,14 +51,14 @@ and again:
 
     # pciconf -vl
 
-Now the output should be:
+Now if the output is like:
 
     ppt1@pci0:8:0:0:	class=0x0c0330 card=0x34831106 chip=0x34831106 rev=0x01 hdr=0x00
         vendor     = 'VIA Technologies, Inc.'
         class      = serial bus
         subclass   = USB
 
-3 Now you can pass the device as a normal iohyve pci pass through:
+3 We can pass the device with iohyve:
 
     # iohyve set bsd(linux)guest pcidev:1=passthru,8/0/0
 
