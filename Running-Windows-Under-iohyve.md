@@ -444,7 +444,7 @@ errno = 37
 ```
 Now we can run the second pass:
 ```
-$ sudo iohyve start win2k8 null.iso
+$ sudo iohyve uefi win2k8 null.iso
 ```
 If you switch back over to the SAC console you can change to the `SACSetupAct` channel and watch things scroll past the screen. 
 This step is really fast and sometimes you can't catch the `SACSetupAct` channel so you are left with a screen that looks like 
