@@ -1,5 +1,5 @@
 #Welcome to the iohyve wiki!
 
-This will be where OS specific "gotchas" will be recorded as well as some basic How-To's. 
+We'll put some general how to articles, updating procedures, and other news here. 
 
 Check the pages in the side bar for specific pages. 
