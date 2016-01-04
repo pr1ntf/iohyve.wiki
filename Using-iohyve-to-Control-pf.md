@@ -4,7 +4,7 @@
 
 The goal, at least at first, is to have one `NAT` per `iohyve` install on the hardcoded `bridge0` device. Guests not in the `NAT` can still be added as a normal `tap` to the "outside world." This feature is only to be used on systems where `pf` is not already being used by the user. We will provide documentation for the power users to *roll their own* `/etc/rc.conf` and `/etc/pf.conf` files.
 
-- `iohyve` will have functions to automatically add guests to a NAT if specified at creation time. 
+- `iohyve` will have functions to automatically add guests to a `NAT` if specified at `creation time`. 
 - `iohyve` will have functions for the user to specify `port forwarding` or adding a guest to a `NAT`.
 - Use `tables` as a way to keep IPs in one place.
 - Use a dataset `/iohyve/NAT` to store information
