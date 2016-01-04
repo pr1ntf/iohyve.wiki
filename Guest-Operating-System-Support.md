@@ -2,8 +2,9 @@
 ####Here is a list of guest operating systems that will be supported by the new [grubcfg](https://github.com/pr1ntf/iohyve/wiki/General-Path-to-1.0#075-goals-submit-to-ports) option in `iohyve`. Feedback is appreciated. 
 
 ###OpenBSD
-- Two normal releases.(`grub.cfg` template per release)
-- One current release.
+- Two normal releases that increment by 0.1 twice a year.(`grub.cfg` template per release)
+- A snapshot image of -current made several times a week allows for upgrading
+from -current to -current without the need to compile from csv.
 - Basically, if OpenBSD supports it, `iohyve` supports it. 
 
 ###NetBSD
