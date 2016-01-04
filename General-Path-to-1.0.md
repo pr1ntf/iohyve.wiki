@@ -11,6 +11,7 @@
 - 3 loaders: `loader=bhyveload`, `loader=grubcfg`, and `loader=uefi`
 - Include `grub.cfg` templates for OpenBSD, NetBSD, Debian, Ubuntu, CentOS, Arch, and even FreeBSD guests.
 - Better `UEFI` support
+- Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)
 
 ###0.8.1 Goals
 - Ability to have guests behind a `NAT` provided by `pf`
