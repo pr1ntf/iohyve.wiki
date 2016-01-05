@@ -25,7 +25,7 @@
 - Ability for `NAT` and `bridge <-> interface` connection to be setup in the `iohyve setup` function
 
 ###0.8.5 Goals (Submit to Ports)
-- Properly document how to setup `rc.conf` and `pf.conf` without the use of the `iohyve setup` function for those who like to roll their own.
+- ~~Properly document how to setup `rc.conf` and `pf.conf` without the use of the `iohyve setup` function for those who like to roll their own.~~ In wiki.
 - `iohyve wipe` function to securely erase `zvol's`
 - Ability for guests to be "templates" (cannot be started or deleted)
 - Introduce `.defaults` dataset so we can start to set guest properties and creation time. 
