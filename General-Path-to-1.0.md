@@ -1,11 +1,16 @@
 #Road Map to iohyve 1.0 Release
 
-###0.8 Goals (Submit to Ports)
-- Utilize `grub-bhyve` custom `grub.cfg` feature.
+###0.7.5 Goals (Submit to Ports)
+- Allow user to provide custom `grub.cfg` and `device.map` files. (`os=custom`)
+- Allow for `autogrub=yes` to be used for `iohyve` to use per-defined and hardcoded ways to boot. ("heredoc")
 - Document `autogrub` and `os=custom`
+- Provide documentation to convert.
+- Release `UPDATING` documentation
+
+###0.8 Goals (Submit to Ports)
 - Fix `grub-bhyve` guests not starting on boot. 
 - Introduce `.defaults` dataset so we can start to set guest properties and creation time.
-- Better `UEFI` support
+- Better `UEFI` support (more disks + passthrough?)
 - Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)
 
 ###0.8.1 Goals
