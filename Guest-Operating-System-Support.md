@@ -24,3 +24,7 @@ from -current to -current without the need to compile from csv.
 ###Arch Linux
 - They are a monthly rolling update. 
 - Could be dynamic to the month (see [current implementation](https://github.com/pr1ntf/iohyve/blob/master/iohyve#L508))
+
+###iX FreeBSD variants?
+- FreeNAS?
+- TrueOS?
