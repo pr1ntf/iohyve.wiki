@@ -37,3 +37,5 @@
 
 ###1.0 Goals
 - If you like it you should put a ring on it. 
+- Interactive mode?
+- `ncurses` type front end?
