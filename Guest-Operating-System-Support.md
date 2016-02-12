@@ -28,3 +28,6 @@ from -current to -current without the need to compile from csv.
 ###iX FreeBSD variants?
 - FreeNAS?
 - TrueOS?
+
+### non-iX FreeBSD variants
+- pfSense
