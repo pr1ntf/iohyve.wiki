@@ -30,4 +30,4 @@ from -current to -current without the need to compile from csv.
 - TrueOS?
 
 ### non-iX FreeBSD variants
-- pfSense
+- pfSense (added by @gonzopancho)
