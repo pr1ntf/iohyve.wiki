@@ -17,6 +17,16 @@ from -current to -current without the need to compile from csv.
 -- Debian/Ubuntu LVM install `grub.cfg` template.
 -- Debian HDD (non-LVM) install `grub.cfg` template.
 
+###Kali Linux
+- They are now a "rolling update" distro as well.
+- Two choices
+-- Live OS
+-- Installed to virtual HDD
+
+###Turnkey Linux?
+- Debian based?
+- More investigation needs to be done on the `grub.cfg` portion
+
 ###CentOS
 - CentOS 6 `grub.cfg` template (possibly with [instructions](https://github.com/pr1ntf/iohyve/wiki/CentOS-6-and-iohyve))
 - CentOS 7 `grub.cfg` template
@@ -28,6 +38,8 @@ from -current to -current without the need to compile from csv.
 ###iX FreeBSD variants?
 - FreeNAS?
 - TrueOS?
+- - More investigation needs to be done on the `grub.cfg` portions
 
-### non-iX FreeBSD variants
-- pfSense (added by @gonzopancho)
+### Non-iX FreeBSD variants
+- pfSense?
+- OPNSense?
