@@ -16,8 +16,11 @@
 ###0.7.7 Goals (Submit to Ports)
 - Fix `grub-bhyve` guests not starting on boot. 
 - Introduce `.defaults` dataset so we can start to set guest properties and creation time.
-- Better `UEFI` support (more disks + passthrough?)
 - Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)
+
+###0.7.9 Goals 
+- Add support for multiple `bridge` interfaces. 
+- Better `UEFI` support (more disks + passthrough?)
 
 ###0.8 Goals (Submit to Ports)
 - NETMAP VALE Switch support for at least one "virtual switch"
