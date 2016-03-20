@@ -9,7 +9,7 @@
 **Status pages:**
 - [Roadmap](https://github.com/pr1ntf/iohyve/wiki/General-Path-to-1.0)
 - [Guest support](https://github.com/pr1ntf/iohyve/wiki/Guest-Operating-System-Support)
-- [pf integration](https://github.com/pr1ntf/iohyve/wiki/Using-iohyve-to-Control-pf)
+- ~~[pf integration](https://github.com/pr1ntf/iohyve/wiki/Using-iohyve-to-Control-pf)~~
 
 **Updating:**
 - [Upgrading from v0.6.0 to v0.6.5+](https://github.com/pr1ntf/iohyve/wiki/Upgrading-from-v0.6.0-to-v0.6.5-and-above)
