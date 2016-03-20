@@ -1,6 +1,6 @@
 #Idea notepad on how to control pf using iohyve for a NAT
 
-#####If you would like to add to this document, feel free to do so, but add your username to the idea.
+#####THIS IDEA IS NO LONGER BEING IMPLEMENTED. KEEPING DOCUMENT FOR HISTORICAL PURPOSES. WE WILL ADD AN "IOHYVE + PF" WIKI ENTRY TO HELP ROLL YOUR OWN.
 
 The goal, at least at first, is to have one `NAT` per `iohyve` install on the hardcoded `bridge0` device. Guests not in the `NAT` can still be added as a normal `tap` to the "outside world." This feature is only to be used on systems where `pf` is not already being used by the user. We will provide documentation for the power users to *roll their own* `/etc/rc.conf` and `/etc/pf.conf` files.
 
