@@ -1,7 +1,7 @@
 #Road Map to iohyve 1.0 Release
 
 ###0.7.4 Goals
-- Fix #111 `ifconfig -l` issue after adding multiple tap support.
+- ~~Fix #111 `ifconfig -l` issue after adding multiple tap support.~~
 - Add `import/export` feature to play nice with other managers. 
 - `iohyve wipe` function to securely erase `zvol's`
 - Ability for guests to be "templates" (cannot be started or deleted) 
