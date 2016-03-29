@@ -21,6 +21,7 @@
 ###0.7.9 Goals 
 - Add support for multiple `bridge` interfaces. 
 - Better `UEFI` support (more disks + passthrough?)
+- Allow `iohyve` datasets to live wherever the user wants them. Ex: `/mnt/iohyve`
 
 ###0.8 Goals (Submit to Ports)
 - NETMAP VALE Switch support for at least one "virtual switch"
