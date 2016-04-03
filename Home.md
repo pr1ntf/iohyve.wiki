@@ -6,6 +6,23 @@ Check the pages in the side bar for specific pages.
 
 #####Below you can also find a mirror of the current `README` file
 
+# iohyve v0.7.3
+"Bear in a Datacenter Edition"
+
+FreeBSD bhyve manager utilizing ZFS and other FreeBSD tools.
+*Over the hill to 1.0*
+
+iohyve creates, stores, manages, and launches bhyve guests utilizing built in FreeBSD features.
+The idea is based on iocage, a jail manager utilizing some of the same principles.
+
+
+DO YOU EVEN MAN PAGE?
+````
+man iohyve			# Installs with 'make install'
+
+cat iohyve.8.txt | less		# Quick and dirty txt file
+````
+
 **Pre-Flight Checklist**
 
 As of v0.7 `iohyve` takes care of setting up your machine if you let it.
@@ -30,9 +47,14 @@ If you want `iohyve` to set up the kernel modules and bridge0 every time you boo
 iohyve_enable="YES"
 iohyve_flags="kmod=1 net=em0"
 ````
-
 If you want more control over your setup, feel free to read the [handbook](https://www.freebsd.org/doc/en/books/handbook/virtualization-host-bhyve.html).
 
+**NOTE**
+
+If you are using [FreeNAS](http://doc.freenas.org/9.10/freenas_jails.html#using-iohyve), you must also run this one-liner to link your datasets correctly.
+```
+ln -s /mnt/iohyve /iohyve
+```
 
 **Usage**
 
