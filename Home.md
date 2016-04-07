@@ -6,23 +6,6 @@ Check the pages in the side bar for specific pages.
 
 #####Below you can also find a mirror of the current `README` file
 
-# iohyve v0.7.3
-"Bear in a Datacenter Edition"
-
-FreeBSD bhyve manager utilizing ZFS and other FreeBSD tools.
-*Over the hill to 1.0*
-
-iohyve creates, stores, manages, and launches bhyve guests utilizing built in FreeBSD features.
-The idea is based on iocage, a jail manager utilizing some of the same principles.
-
-
-DO YOU EVEN MAN PAGE?
-````
-man iohyve			# Installs with 'make install'
-
-cat iohyve.8.txt | less		# Quick and dirty txt file
-````
-
 **Pre-Flight Checklist**
 
 As of v0.7 `iohyve` takes care of setting up your machine if you let it.
@@ -225,4 +208,11 @@ iohyve set archguest loader=grub-bhyve
 iohyve set archguest os=arch
 iohyve install archguest archlinux-2015.10.01-dual.iso
 iohyve console archguest
+````
+Try out CentOS or RHEL _(note version 6 would use os=centos6)_:
+````
+iohyve set centosguest loader=grub-bhyve
+iohyve set centosguest os=centos7
+iohyve install centosguest CentOS-7-x86_64-Everything-1511.iso
+iohyve console centosguest
 ````
