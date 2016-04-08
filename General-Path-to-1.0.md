@@ -3,8 +3,7 @@
 ###0.7.4 Goals
 - ~~Fix #111 `ifconfig -l` issue after adding multiple tap support.~~
 - Add `import/export` feature to play nice with other managers. 
-- `iohyve wipe` function to securely erase `zvol's`
-- Ability for guests to be "templates" (cannot be started or deleted) 
+- `iohyve wipe` function to securely erase `zvol's` 
 
 ###0.7.5 Goals (Submit to Ports)
 - Allow user to provide custom `grub.cfg` and `device.map` files. (`os=custom`)
@@ -17,6 +16,7 @@
 - Fix `grub-bhyve` guests not starting on boot. 
 - Introduce `.defaults` dataset so we can start to set guest properties and creation time.
 - Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)
+- Ability for guests to be "templates" (cannot be started or deleted)
 
 ###0.7.9 Goals 
 - Add support for multiple `bridge` interfaces. 
