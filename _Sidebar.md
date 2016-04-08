@@ -13,3 +13,6 @@
 
 **Updating:**
 - [Upgrading from v0.6.0 to v0.6.5+](https://github.com/pr1ntf/iohyve/wiki/Upgrading-from-v0.6.0-to-v0.6.5-and-above)
+
+**Contributing:**
+- [Create a man page](https://github.com/pr1ntf/iohyve/wiki/Creating-a-man-page)
