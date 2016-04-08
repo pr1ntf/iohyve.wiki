@@ -1,3 +1,5 @@
+#### This page is outdated and only should be used for archive purposes. Please see the [README](https://github.com/pr1ntf/iohyve/blob/master/README.md) for up to date info on how to run CentOS under iohyve. 
+
 Try out CentOS 6:
 ````
 iohyve set centguest loader=grub-bhyve
