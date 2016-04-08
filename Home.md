@@ -68,17 +68,19 @@ forcekill [name]
 scram
 destroy [name]
 rename [name] [newname]
-delete [name]
+delete [-f] [name]
 set [name] [prop1=value] [prop2=value]...
 get [name] [prop]
+rmpci [-f] [name] [pcidev:N]
 getall [name]
 add [name] [size]
-remove [name] [diskN]
+remove [-f] [name] [diskN]
 resize [name] [diskN] [size]
 disks [name]
 snap [name]@[snapshotname]
 roll [name]@[snapshotname]
 clone [name] [clonename]
+export [name]
 snaplist
 taplist
 activetaps
