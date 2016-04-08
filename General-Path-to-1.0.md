@@ -1,10 +1,5 @@
 #Road Map to iohyve 1.0 Release
 
-###0.7.4 Goals
-- ~~Fix #111 `ifconfig -l` issue after adding multiple tap support.~~
-- ~~Add `export` feature to play nice with other managers.~~
-- `iohyve wipe` function to securely erase `zvol's` 
-
 ###0.7.5 Goals
 - Allow user to provide custom `grub.cfg` and `device.map` files. (`os=custom`)
 - Allow for `autogrub=yes` to be used for `iohyve` to use per-defined and hardcoded ways to boot. ("heredoc")
