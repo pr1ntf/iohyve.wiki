@@ -17,5 +17,15 @@ Starting bsdguest... (Takes 15 seconds for FreeBSD guests)
 This version of your guest is outdated.
 Please run iohyve fix-bargs guestname to update.
 ````
-To set default arguments, I have added the `fix-bargs` function. Simply run `iohyve fix-bargs bsdguest`
-and iohyve will set a default. 
+~~To set default arguments, I have added the `fix-bargs` function. Simply run `iohyve fix-bargs bsdguest`
+and iohyve will set a default.~~
+
+```
+# Fix legacy bhyve arguments
+__fixbargs() {
+	local name="$2"
+	local pool="$(zfs list -H -t volume | grep $name | grep disk0 | cut -d '/' -f 1 | head -n1)"
+	echo "Setting default bargs flags for bhyve to $name..."
+	zfs set iohyve:bargs=-A_-H_-P $pool/iohyve/$name
+}
+```
