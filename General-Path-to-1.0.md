@@ -1,12 +1,5 @@
 #Road Map to iohyve 1.0 Release
 
-###0.7.5 Goals
-- ~~Allow user to provide custom `grub.cfg` and `device.map` files. (`os=custom`)~~
-- ~~Allow for `os=$os` to be used for `iohyve` to use per-defined and hardcoded ways to boot.~~
-- ~~Document `os=$os` and `os=custom`~~
-- Provide documentation to convert.
-- Release `UPDATING` documentation
-
 ###0.7.7 Goals
 - ~~Fix `grub-bhyve` guests not starting on boot.~~ 
 - Introduce `.defaults` dataset so we can start to set guest properties and creation time.
