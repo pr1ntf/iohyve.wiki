@@ -11,7 +11,7 @@
 - ~~Fix `grub-bhyve` guests not starting on boot.~~ 
 - Introduce `.defaults` dataset so we can start to set guest properties and creation time.
 - Add `import` function that feeds off the .defaults if no `properties.ucl` exists. 
-- Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)
+- ~~Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)~~
 - Ability for guests to be "templates" (cannot be started or deleted)
 
 ###0.7.9 Goals 
