@@ -2,8 +2,8 @@
 
 ###0.7.5 Goals
 - ~~Allow user to provide custom `grub.cfg` and `device.map` files. (`os=custom`)~~
-- Allow for `os=$os` to be used for `iohyve` to use per-defined and hardcoded ways to boot. ("heredoc")
-- Document `os=$os` and ~~`os=custom`~~
+- ~~Allow for `os=$os` to be used for `iohyve` to use per-defined and hardcoded ways to boot.~~
+- ~~Document `os=$os` and `os=custom`~~
 - Provide documentation to convert.
 - Release `UPDATING` documentation
 
