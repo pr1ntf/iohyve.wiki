@@ -14,6 +14,7 @@
 
 ###0.8 Goals
 - NETMAP VALE Switch support for at least one "virtual switch"
+- Take a second look at automatic restarts of guests, and provide documentation. 
 
 ###0.9 Goals
 - Cleanup  how we list things again (list vs. info etc...)?
