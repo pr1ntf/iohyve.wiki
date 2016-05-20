@@ -1,5 +1,3 @@
-#Using pf to set up IP forwarding to iohyve guests
-
 ###DON'T JUST COPY AND PASTE MY CONFIGURATIONS AND EXPECT THEM TO WORK
 ###Learn what they are doing, and why. 
 
