@@ -21,7 +21,7 @@
 ###0.9 Goals
 - Cleanup  how we list things again (list vs. info etc...)?
 - Suggestions?
-- Separate functions into libraries?
+- ~~Separate functions into libraries?~~
 - Ability to add libraries to `iocage` libraries?
 
 ###1.0 Goals
