@@ -4,6 +4,7 @@
 - [Running Windows Under iohyve](https://github.com/pr1ntf/iohyve/wiki/Running-Windows-Under-iohyve)
 - [Using iohyve over WiFi](https://github.com/pr1ntf/iohyve/wiki/Using-iohyve-over-WiFi)
 - [X11 Forwarding with Kali Linux and bhyve](https://github.com/pr1ntf/iohyve/wiki/X11-Forwarding-with-Kali-Linux-and-bhyve)
+- [UEFI-GOP and iohyve](https://github.com/pr1ntf/iohyve/wiki/UEFI-GOP-and-iohyve)
 
 **Status pages:**
 - [Roadmap](https://github.com/pr1ntf/iohyve/wiki/General-Path-to-1.0)
