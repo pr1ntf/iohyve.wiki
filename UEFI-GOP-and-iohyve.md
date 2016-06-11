@@ -26,7 +26,7 @@ iohyve create win10 16G
 
 In order to use the new UEFI-GOP bits, you must set some properties on the newly created guest like:
 ```
-iohyve set win10 ram=4096M cpu=2 vnc=YES vnc_port=5900 vnc_wait=YES vnc_tablet=YES 
+iohyve set win10 loader=uefi ram=4096M cpu=2 vnc=YES vnc_port=5900 vnc_wait=YES vnc_tablet=YES 
 ```
 
 With these settings, we make sure that the guest RAM is `4096M`, the number of virtual CPU's is `2`, the VNC port is `5900`, the guest will not start until the VNC server is connected (`vnc_wait=YES`), and that the tablet touch interface is connected for better responsiveness in the VNC console (`vnc_tablet=YES`).
