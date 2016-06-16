@@ -4,7 +4,7 @@
 - ~~Fix `grub-bhyve` guests not starting on boot.~~ 
 - Introduce `.defaults` dataset so we can start to set guest properties and creation time.
 - ~~Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)~~
-- Ability for guests to be "templates" (cannot be started or deleted)
+- ~~Ability for guests to be "templates" (cannot be started or deleted)~~
 - Change syntax of ZFS commands to match ZFS syntax. 
 
 ###0.7.9 Goals 
