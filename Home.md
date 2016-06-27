@@ -32,6 +32,10 @@ iohyve_flags="kmod=1 net=em0"
 ````
 If you want more control over your setup, feel free to read the [handbook](https://www.freebsd.org/doc/en/books/handbook/virtualization-host-bhyve.html).
 
+**GRUB Guests**
+
+In order to boot guests using GRUB, you must install the [sysutils/grub2-bhyve](https://www.freshports.org/sysutils/grub2-bhyve/) port. You can also just run `pkg install grub2-bhyve` if you'd like. 
+
 **NOTE**
 
 If you are using [FreeNAS](http://doc.freenas.org/9.10/freenas_jails.html#using-iohyve), you must also run this one-liner to link your datasets correctly.
@@ -81,7 +85,7 @@ resize <name> <diskN> <size>
 disks <name>
 snap <name>@<snap>
 roll <name>@<snap>
-clone [-c | -r] <name> <clonename>
+clone [-r] <name> <clonename>
 export <name>
 snaplist
 taplist
@@ -95,21 +99,21 @@ help
 **General Usage**
 
 List all guests created with:
-
-    iohyve list
-
+```
+iohyve list
+```
 You can change guest properties by using set:
-
-    iohyve set bsdguest ram=512M                 #set ram to 512 Megabytes
-    iohyve set bsdguest cpu=1                    #set cpus to 1 core
-    iohyve set bsdguest pcidev:1=passthru,2/0/0  #pass through a pci device
-
+```
+iohyve set bsdguest ram=512M                 #set ram to 512 Megabytes
+iohyve set bsdguest cpu=1                    #set cpus to 1 core
+iohyve set bsdguest pcidev:1=passthru,2/0/0  #pass through a pci device
+```
 You can also set more than one property at once:
 ```
 iohyve set bsdguest tap=tap0 con=nmdm0		#set tap0 and nmdm0
 ```
 You can also set a description that can be a double quoted (") string with no equals sign (=).
-All spaces are turned into underscores (_). At guest creation, the description is the output of `date`
+At guest creation, the description is the output of `date`
 ````
 iohyve set bsdguest description="This is my string"
 ````
@@ -121,16 +125,16 @@ iohyve destroy bsdguest
 ```
 
 Get a specific guest property:
-
-    iohyve get bsdguest ram
-
+```
+iohyve get bsdguest ram
+```
 Get all guest properties:
-
-    iohyve getall bsdguest
-
+```
+iohyve getall bsdguest
+```
 Do cool ZFS stuff to a guest:
 ````
-#Take a snapshot of a guest.
+# Take a snapshot of a guest.
 iohyve snap bsdguest@beforeupdate  #take snapshot
 iohyve snaplist                    #list snapshots
 iohyve roll bsdguest@beforeupdate  #rollback to snapshot
@@ -139,44 +143,52 @@ iohyve roll bsdguest@beforeupdate  #rollback to snapshot
 # This is not a zfs clone, but a true copy of a dataset
 iohyve clone bsdguest dolly	   #make a clone of bsdguest to dolly
 ````
+**Creating guest templates**
+
+You can lock a guest from being reinstalled, started, renamed, or deleted by making it a template. 
+To set a guest as a template, you must set the `template` property to `YES`. The `YES` must be in all caps. 
+EX:
+```
+iohyve set bsdguest template=YES
+```
 **FreeBSD Guests**
 
 Fetch FreeBSD install ISO for later:
-
-    iohyve fetchiso ftp://ftp.freebsd.org/.../10.1/FreeBSD-10.1-RELEASE-amd64-bootonly.iso
-
+```
+iohyve fetchiso ftp://ftp.freebsd.org/.../10.1/FreeBSD-10.1-RELEASE-amd64-bootonly.iso
+```
 Rename the ISO if you would like:
-
-    iohyve renameiso FreeBSD-10.1-RELEASE-amd64-bootonly.iso fbsd10.iso
-
+```
+iohyve renameiso FreeBSD-10.1-RELEASE-amd64-bootonly.iso fbsd10.iso
+```
 Create a new FreeBSD guest named bsdguest with an 8Gigabyte virtual HDD:
-
-    iohyve create bsdguest 8G
-
+```
+iohyve create bsdguest 8G
+```
 List ISO's:
-
-    iohyve isolist
-
+```
+iohyve isolist
+```
 Install the FreeBSD guest bsdguest:
-
-    iohyve install bsdguest FreeBSD-10.1-RELEASE-amd64-bootonly.iso
-
+```
+iohyve install bsdguest FreeBSD-10.1-RELEASE-amd64-bootonly.iso
+```
 Console into the installation:
-
-    iohyve console bsdguest
-
+```
+iohyve console bsdguest
+```
 Once installation is done, exit console (~~.) and stop guest:
-
-    iohyve stop bsdguest
-
+```
+iohyve stop bsdguest
+```
 Now that the guest is installed, it can be started like usual:
-
-    iohyve start bsdguest
-
+```
+iohyve start bsdguest
+```
 Some guest os's can be gracefully stopped:
-
-    iohyve stop bsdguest
-
+```
+iohyve stop bsdguest
+```
 If you are having problems with a guest that is unresponsive you can forcekill it as a last resort.
 USE THIS WITH CAUTION, IT WILL KILL ALL PROCESSES THAT MATCH THE NAME OF THE GUEST. 
 ```
