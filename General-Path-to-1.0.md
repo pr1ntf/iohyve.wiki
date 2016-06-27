@@ -6,6 +6,7 @@
 - ~~Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)~~
 - ~~Ability for guests to be "templates" (cannot be started or deleted)~~
 - Change syntax of ZFS commands to match ZFS syntax. 
+- Import changes from the Lars "MEGA-DIFF" #170
 
 ###0.7.9 Goals 
 - Add `import` function that feeds off the .defaults if no `properties.ucl` exists. 
