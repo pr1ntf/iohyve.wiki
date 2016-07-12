@@ -1,3 +1,5 @@
+## This document is now outdated as UEFI-GOP Support is in HEAD. 
+
 There is now an experimental FreeBSD bhyve branch that allows for a VNC console to be attached to your bhyve guests. It's not in HEAD as of yet, but there is a [feature branch](https://svnweb.freebsd.org/base?view=revision&sortby=date&revision=300829) available to test. As of 2016/06/09 iohyve can utilize these new features so you can use UEFI-GOP on bhyve to use a VNC console to install and use guests. Please note that this is still experimental, and over time this document may change as this feature is still undergoing active development on both `bhyve` and `iohyve`. 
 
 Before we begin, please read over the [bhyve/UEFI](https://wiki.freebsd.org/bhyve/UEFI) Wiki page. Pay close attention to the **Retrieve and Build the Project Branch and Firmware Binary** portion to build the `bhyve` binary. At this time, running `make install` will not install the `bhyve` binary to `/usr/sbin`. Because of this, we must do something a bit hacky to get it working with `iohyve`. 
