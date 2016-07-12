@@ -12,12 +12,13 @@
 - Add `import` function that feeds off the .defaults if no `properties.ucl` exists. 
 - Add support for multiple `bridge` interfaces. 
 - Better `UEFI` support (more disks + passthrough?)
-- Allow `iohyve` datasets to live wherever the user wants them. Ex: `/mnt/iohyve`
-- Bug test and document `rcboot`
+- Allow different volmodes for ZVOLs
 
 ###0.8 Goals
 - NETMAP VALE Switch support for at least one "virtual switch"
 - Take a second look at automatic restarts of guests, and provide documentation. 
+- Bug test and document `rcboot`
+- Allow `iohyve` datasets to live wherever the user wants them. Ex: `/mnt/iohyve`
 
 ###0.9 Goals
 - Cleanup  how we list things again (list vs. info etc...)?
