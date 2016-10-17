@@ -40,7 +40,7 @@ iohyve set win10 bargs="-H -w"
 
 Now we can install the Windows 10 VM:
 ```
-iohyve install install win10 Win10_1511_English_x64.iso
+iohyve install win10 Win10_1511_English_x64.iso
 ```
 
 Since the default settings for the `iohyve` UEFI-GOP settings attach the VNC server to `127.0.0.1`, you can connect to the VNC server on the local machine with something like `vncviewer 127.0.0.1:5900` if you are working on a local machine. 
