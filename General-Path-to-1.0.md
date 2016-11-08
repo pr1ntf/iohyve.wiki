@@ -17,7 +17,7 @@
 - Take a second look at automatic restarts of guests, and provide documentation. 
 - Bug test and document `rcboot`
 - Better `UEFI` support and documentation (more disks + passthrough?)
-- Add ability to attach custom slots (IE `iohyve set bsdguest slot4:8=ahci-hd,/dev/ada1`
+- Add ability to attach custom slots (IE `iohyve set bsdguest slot4:8=ahci-hd,/dev/ada1`)
 
 ###0.9 Goals
 - Cleanup  how we list things again (list vs. info etc...)?
