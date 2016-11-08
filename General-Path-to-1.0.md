@@ -16,7 +16,7 @@
 ###0.8 Goals
 - Take a second look at automatic restarts of guests, and provide documentation. 
 - Bug test and document `rcboot`
-- Better `UEFI` support (more disks + passthrough?)
+- Better `UEFI` support and documentation (more disks + passthrough?)
 
 ###0.9 Goals
 - Cleanup  how we list things again (list vs. info etc...)?
