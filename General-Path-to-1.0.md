@@ -12,6 +12,7 @@
 - Add `import` function that feeds off the .defaults if no `properties.ucl` exists. 
 - Add support for multiple `bridge` interfaces. 
 - Allow different volmodes for ZVOLs
+- Properly handle filenames with spaces as long as surrounded by quotes. 
 
 ###0.8 Goals
 - Take a second look at automatic restarts of guests, and provide documentation. 
