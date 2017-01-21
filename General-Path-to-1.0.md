@@ -7,7 +7,6 @@
 - Import changes from the Lars "MEGA-DIFF" #170 (`[ -z $foo ] needs "" around the variable name.`)
 - Verify `os` property.
 - Check for verbose boot logging. See #229
-- Take a look and create a recipe for CentOS guests without XFS. See #224
 - iohyve import/export to/from a file (ZFS send/receive).
 
 ###0.7.9 Goals  
@@ -16,6 +15,7 @@
 - Allow `virtio-blk` and `n1000` emulation.
 - Properly handle filenames with spaces as long as surrounded by quotes. 
 - Replace snapshot functions with automated `zfstools` like functionality. (Automation)
+- Take a look and create a recipe for CentOS guests without XFS. See #224
 
 ###0.8 Goals
 - Take a second look at automatic restarts of guests, and provide documentation. 
