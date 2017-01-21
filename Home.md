@@ -6,6 +6,23 @@ Check the pages in the side bar for specific pages.
 
 #####Below you can also find a mirror of the current `README` file
 
+# iohyve v0.7.7
+"I Think I'll Go for a Walk Edition"
+
+FreeBSD bhyve manager utilizing ZFS and other FreeBSD tools.
+*Everything is fine.*
+
+iohyve creates, stores, manages, and launches bhyve guests utilizing built in FreeBSD features.
+The idea is based on iocage, a jail manager utilizing some of the same principles.
+
+
+DO YOU EVEN MAN PAGE?
+````
+man iohyve			# Installs with 'make install'
+
+cat iohyve.8.txt | less		# Quick and dirty txt file
+````
+
 **Pre-Flight Checklist**
 
 As of v0.7 `iohyve` takes care of setting up your machine if you let it.
@@ -38,7 +55,7 @@ In order to boot guests using GRUB, you must install the [sysutils/grub2-bhyve](
 
 **NOTE**
 
-If you are using [FreeNAS](http://doc.freenas.org/9.10/freenas_jails.html#using-iohyve), you must also run this one-liner to link your datasets correctly.
+If you are using [FreeNAS](http://doc.freenas.org/9.10/freenas_jails.html#using-iohyve), you must also have this link so your datasets are called correctly. This should be done by `iohyve setup pool=poolname` but here is the command just in case:
 ```
 ln -s /mnt/iohyve /iohyve
 ```
@@ -226,6 +243,8 @@ iohyve install archguest archlinux-2015.10.01-dual.iso
 iohyve console archguest
 ````
 Try out CentOS or RHEL _(note version 6 would use os=centos6)_:
+
+_Note: CentOS7 will no longer work without custom partitioning on the guest. `grub2-bhyve` cannot boot from the new CentOS7 default XFS._
 ````
 iohyve set centosguest loader=grub-bhyve
 iohyve set centosguest os=centos7
