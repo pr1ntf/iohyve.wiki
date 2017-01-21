@@ -7,15 +7,15 @@
 - Import changes from the Lars "MEGA-DIFF" #170 (`[ -z $foo ] needs "" around the variable name.`)
 - Verify `os` property.
 - Check for verbose boot logging. See #229
-- Take a look and creating recipe for CentOS guests without XFS. See #224
+- Take a look and create a recipe for CentOS guests without XFS. See #224
+- iohyve import/export to/from a file (ZFS send/receive).
 
-###0.7.9 Goals 
-- Add `import` function that feeds off the .defaults if no `properties.ucl` exists. 
-- Add support for multiple `bridge` interfaces. 
-- Change syntax of ZFS commands to match ZFS syntax. 
-- Introduce `.defaults` dataset so we can start to set guest properties and creation time.
-- Allow different volmodes for ZVOLs
+###0.7.9 Goals  
+- Add support for multiple `bridge` interfaces.  
+- Allow different volmodes for ZVOLs.
+- Allow `virtio-blk` and `n1000` emulation.
 - Properly handle filenames with spaces as long as surrounded by quotes. 
+- Replace snapshot functions with automated `zfstools` like functionality. (Automation)
 
 ###0.8 Goals
 - Take a second look at automatic restarts of guests, and provide documentation. 
@@ -27,8 +27,7 @@
 - Cleanup  how we list things again (list vs. info etc...)?
 - Suggestions?
 - ~~Separate functions into libraries?~~
-- Ability to add libraries to `iocage` libraries?
-- Documentation Sprint to create Handbook-type Wiki
+- Documentation Sprint to create Handbook-type Wiki. (Clean it up a bit)
 
 ###1.0 Goals
 - If you like it you should put a ring on it. 
