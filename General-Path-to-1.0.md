@@ -4,7 +4,7 @@
 - ~~Fix `grub-bhyve` guests not starting on boot.~~ 
 - ~~Standardize isofetch, isocp, isorename, fwfetch, fwcp, fwrename etc... (Document UPDATING)~~
 - ~~Ability for guests to be "templates" (cannot be started or deleted)~~
-- Import changes from the Lars "MEGA-DIFF" #170 (`[ -z $foo ] needs "" around the variable name.`)
+- ~~Import changes from the Lars "MEGA-DIFF" #170 (`[ -z $foo ] needs "" around the variable name.`)~~ _First pass pushed, more to come._
 - Verify `os` property.
 - Check for verbose boot logging. See #229
 - iohyve import/export to/from a file (ZFS send/receive).
