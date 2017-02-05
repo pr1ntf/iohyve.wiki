@@ -6,6 +6,7 @@
 - ~~Ability for guests to be "templates" (cannot be started or deleted)~~
 - ~~Import changes from the Lars "MEGA-DIFF" #170 (`[ -z $foo ] needs "" around the variable name.`)~~ _First pass pushed, more to come._
 - Verify `os` property.
+- Add `ubuntu` os property that just uses `d8lvm`
 - Check for verbose boot logging. See #229
 - Check for zombie grub-bhyve processes and other stuff from #233
 - iohyve import/export to/from a file (ZFS send/receive).
@@ -14,6 +15,7 @@
 - Add support for multiple `bridge` interfaces.  
 - Allow different volmodes for ZVOLs.
 - Allow `virtio-blk` and `n1000` emulation.
+- Add new guest property `bhyvepath` in case people have compiled custom versions of `bhyve`
 - Properly handle filenames with spaces as long as surrounded by quotes. 
 - Replace snapshot functions with automated `zfstools` like functionality. (Automation)
 - Take a look and create a recipe for CentOS guests without XFS. See #224
