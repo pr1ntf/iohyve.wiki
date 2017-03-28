@@ -4,7 +4,7 @@ We'll put some general how to articles, updating procedures, and other news here
 
 Check the pages in the side bar for specific pages. 
 
-#####Below you can also find a mirror of the current `README` file
+##### Below you can also find a mirror of the current `README` file
 
 # iohyve v0.7.7
 "I Think I'll Go for a Walk Edition"
