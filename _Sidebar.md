@@ -4,6 +4,7 @@
 - [Running Windows Under iohyve](https://github.com/pr1ntf/iohyve/wiki/Running-Windows-Under-iohyve)
 - [Using iohyve over WiFi](https://github.com/pr1ntf/iohyve/wiki/Using-iohyve-over-WiFi)
 - [X11 Forwarding with Kali Linux and bhyve](https://github.com/pr1ntf/iohyve/wiki/X11-Forwarding-with-Kali-Linux-and-bhyve)
+- [Installing CentOS7 on FreeNAS](https://github.com/pr1ntf/iohyve/wiki/CentOS-7-on-FreeNAS)
 
 **Status pages:**
 - [Roadmap](https://github.com/pr1ntf/iohyve/wiki/General-Path-to-1.0)
