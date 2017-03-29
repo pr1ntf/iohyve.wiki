@@ -6,8 +6,8 @@ Check the pages in the side bar for specific pages.
 
 ##### Below you can also find a mirror of the current `README` file
 
-# iohyve v0.7.7
-"I Think I'll Go for a Walk Edition"
+# iohyve v0.7.8
+"I'd Rather be in the Delta Quadrant Edition"
 
 FreeBSD bhyve manager utilizing ZFS and other FreeBSD tools.
 *Everything is fine.*
@@ -94,7 +94,7 @@ rename <name> <newname>
 delete [-f] <name>
 set <name> <property=value> ...
 get <name> <prop>
-rmpci [-f] <name> <pcidev:N>
+rmprop [-f] <name> <property>
 getall <name>
 add <name> <size> [pool]
 remove [-f] <name> <diskN>
@@ -106,6 +106,8 @@ clone [-r] <name> <clonename>
 export <name>
 snaplist
 taplist
+tapadd <name> [iface]
+tapdel <name> <tap>
 activetaps
 conlist
 console <name>
@@ -244,14 +246,14 @@ iohyve console archguest
 ````
 Try out CentOS or RHEL _(note version 6 would use os=centos6)_:
 
-_Note: CentOS7 will no longer work without custom partitioning on the guest. `grub2-bhyve` cannot boot from the new CentOS7 default XFS._
+_Note: CentOS7 will no longer work without custom partitioning on the guest. `grub2-bhyve` cannot boot from the new CentOS7 default XFS. Please see the [wiki](https://github.com/pr1ntf/iohyve/wiki/CentOS-7-on-FreeNAS) for information on how to use custom partitioning in a CentOS kickstart file._
 ````
 iohyve set centosguest loader=grub-bhyve
 iohyve set centosguest os=centos7
 iohyve install centosguest CentOS-7-x86_64-Everything-1511.iso
 iohyve console centosguest
 ````
-#####Use your own custom `grub.cfg` and `device.map` files
+##### Use your own custom `grub.cfg` and `device.map` files
 
 If you don't want iohyve to take care of the `grub.cfg` and `device.map` files, you can now "roll your own" and place them in the guests dataset (`/iohyve/guestname/`). 
 Of course, you must set the guest properties `loader=grub-bhyve` and `os=custom`.
