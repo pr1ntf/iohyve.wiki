@@ -20,7 +20,7 @@
 - Replace snapshot functions with automated `zfstools` like functionality. (Automation)
 - Better `UEFI` support and documentation (more disks + passthrough?)
 - Allow different volmodes for ZVOLs.
-- Take a look and create a recipe for CentOS guests without XFS. See #224
+- ~~Take a look and create a recipe for CentOS guests without XFS. See #224~~ [Completed](https://github.com/pr1ntf/iohyve/wiki/CentOS-7-on-FreeNAS) thanks to @vdanen and now mentioned on the main README.
 
 ### 0.9 Goals
 - Cleanup  how we list things again (list vs. info etc...)?
