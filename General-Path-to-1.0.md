@@ -3,7 +3,7 @@
 ### 0.7.9 Goals  
 - ~~Add support for multiple `bridge` interfaces.~~ 
 - Allow `virtio-blk` and `n1000` emulation.
-- ~~Add new guest property `bhyvepath` in case people have compiled custom versions of `bhyve`.~~ Added *NEEDS DOCUMENTATION*
+- ~~Add new guest property `bhyvepath` in case people have compiled custom versions of `bhyve`.~~ Added 
 - Add new guest property `bootmedia` to always boot from an ISO before the first zvol (disk0). 
 - Verify `os` property.
 - ~~Add `ubuntu` os property that just uses `d8lvm`~~ Added. 
