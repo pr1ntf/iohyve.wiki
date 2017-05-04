@@ -6,6 +6,10 @@
 - [X11 Forwarding with Kali Linux and bhyve](https://github.com/pr1ntf/iohyve/wiki/X11-Forwarding-with-Kali-Linux-and-bhyve)
 - [Installing CentOS7 on FreeNAS](https://github.com/pr1ntf/iohyve/wiki/Installing-CentOS-7-on-FreeNAS)
 
+**Documentation:**
+- [Manual](https://github.com/pr1ntf/iohyve/wiki/Manual)
+- [Readme](https://github.com/pr1ntf/iohyve/wiki/)
+
 **Status pages:**
 - [Roadmap](https://github.com/pr1ntf/iohyve/wiki/General-Path-to-1.0)
 - [Guest support](https://github.com/pr1ntf/iohyve/wiki/Guest-Operating-System-Support)
