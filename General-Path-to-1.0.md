@@ -15,6 +15,7 @@
 - iohyve import/export to/from a file (ZFS send/receive).
 - Allow `virtio-blk` and `n1000` emulation.
 - Add $PAGER support to isolist and fw list. 
+- Add ability to clone a guest without a disk
 
 
 ### 0.8.1 Goals
