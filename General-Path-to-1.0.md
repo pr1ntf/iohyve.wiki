@@ -1,12 +1,5 @@
 # Road Map to iohyve 1.0 Release
 
-### 0.7.9 Goals  
-- ~~Add support for multiple `bridge` interfaces.~~ 
-- ~~Add new guest property `bhyvepath` in case people have compiled custom versions of `bhyve`.~~ Added 
-- ~~Document `os` property.~~
-- ~~Add `ubuntu` os property that just uses `d8lvm`~~ Added. 
-- ~~Check for zombie grub-bhyve processes and other stuff from #233~~
-
 ### 0.8.0 Goals
 - Take a second look at automatic restarts of guests, and provide documentation. 
 - Bug test and document `rcboot` (migrate boot -> rcboot)
