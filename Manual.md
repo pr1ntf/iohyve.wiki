@@ -1,7 +1,6 @@
 ##### Below you can also find a mirror of the current page page.
-```
 NAME
-iohyve(8) - bhyve manager/launcher v0.7.8 "I'd Rather be in the Delta Quadrant Edition"
+iohyve(8) - bhyve manager/launcher v0.7.9 "I Believe in You, You Can Do the Thing Edition"
 
 SYNOPSIS
 iohyve version
@@ -39,6 +38,7 @@ iohyve resize <name> <diskN> <size>
 iohyve disks <name>
 iohyve snap <name>@<snap>
 iohyve roll <name>@<snap>
+iohyve rmsnap [-f] <name>@<snap>
 iohyve clone [-r] <name> <clonename>
 iohyve export <name>
 iohyve snaplist
@@ -237,6 +237,12 @@ roll		Rollback guest to a snapshot.
 		name of the guest and <snap> is what you would
 		like to name the snapshot.
 
+rmsnap		Removes a snapshot of a guest
+		Usage: 'iohyve rmsnap <name>@<snap>' where <name> is the name
+		of the guest operating system. <snap> is the snapshot
+		you want removed. Use with caution. If [-f] is supplied
+		before the <name>, there is no prompt to remove.
+
 clone		Clone a guest. Note that this will clone all of the properties.
 		If you want to use the clone and the original guest at the
 		same time you will need to change the tap and nmdm properties
@@ -326,7 +332,10 @@ bhyve_path=[path]	Set the path to a custom binary of bhyve if it's not in /usr/s
 UTC=[YES|NO]		Set to "YES" to set the bhyve clock to UTC. On by default. 
 loader=[loadername]	Default is bhyveload. Use grub-bhyve to boot using grub2-bhyve if installed.
 			Set to uefi to use UEFI booting. (Requires fw to be set)
-fw=[firmware]		The firmware to use when booting via UEFI. See cpfw and fetchfw for more info.
+fw=[firmware]		The firmware to use when booting via UEFI. See cpfw and fetchfw for more info
+			on adding firmware to iohyve. If you installed the systutils/bhyve-uefi
+			package or port, you must run iohyve cpfw /usr/local/share/uefi-firmware/BHYVE_UEFI.fd
+			and set fw=BHYVE_UEFI.fd (view installed fw with iohyve fwlist).
 os=[osname]		If using the grub-bhyve loader you can specify an os type to automatically 
 			boot some OS's. Choices are openbsd57, openbsd58, openbsd59, openbsd60, 
 			openbsd61, netbsd, debian (non-LVM), d8lvm (LVM installs), centos6, 
@@ -336,7 +345,7 @@ os=[osname]		If using the grub-bhyve loader you can specify an os type to automa
 vnc=[YES|NO]		Change to YES to use the bhyve fbuf UEFI firmware which uses VNC over TCP. 
 			Special UEFI firmware is required for this, and can be found in ports. 
 vnc_wait=[YES|NO]	Tells bhyve not to boot the guest until a connections is established via VNC.
-vnc_tablet[YESS|NO]		Tells bhyve to use the XHCI Tablet Touch Interface that makes the mouse 
+vnc_tablet[YES|NO]	Tells bhyve to use the XHCI Tablet Touch Interface that makes the mouse 
 			behave better on some OS's. Does not work on all OS's. 
 vnc_ip=[ip addr]	IP Address to bind the TCP VNC server to. 127.0.0.1 by default.
 vnc_port[N]		TCP Port to bind the VNC server to.
@@ -438,4 +447,3 @@ Trent -- @pr1ntf
 SEE ALSO
 bhyve(8), bhyveload(8), zfs(8), nmdm(4),
 cu(1), if_bridge(4), grub2-bhyve(8)
-```
